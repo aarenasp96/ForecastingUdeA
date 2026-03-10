@@ -1,0 +1,62 @@
+# =============================================================================
+# ForecastingUdeA - requirements.txt
+# Pronostico de Demanda Electrica del SIN Colombiano
+# =============================================================================
+# Instalar con: pip install -r requirements.txt
+# =============================================================================
+
+# -- Core ---------------------------------------------------------------------
+pandas>=2.1.0
+numpy>=1.26.0
+
+# -- Ingesta de datos (API Socrata) -------------------------------------------
+requests>=2.31.0
+tqdm>=4.66.0
+
+# -- Base de datos (PostgreSQL) -----------------------------------------------
+psycopg2-binary>=2.9.9
+sqlalchemy>=2.0.0
+
+# -- Analisis exploratorio y estadistico --------------------------------------
+scipy>=1.11.0
+statsmodels>=0.14.0
+pmdarima>=2.0.0
+
+# -- Visualizacion ------------------------------------------------------------
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.18.0
+
+# -- Feature Engineering ------------------------------------------------------
+holidays>=0.40
+scikit-learn>=1.3.0
+
+# -- Modelos: Arboles de ensamble ---------------------------------------------
+xgboost>=2.0.0
+lightgbm>=4.1.0
+
+# -- Optimizacion de hiperparametros ------------------------------------------
+optuna>=3.4.0
+
+# -- Modelos: Deep Learning ---------------------------------------------------
+torch>=2.1.0
+# neuralforecast>=1.7.0    # Instalar despues: pip install neuralforecast
+
+# -- Interpretabilidad --------------------------------------------------------
+shap>=0.44.0
+
+# -- Geoespacial y mapas ------------------------------------------------------
+geopandas>=0.14.0
+folium>=0.15.0
+contextily>=1.4.0
+
+# -- Clustering y reduccion de dimensionalidad --------------------------------
+umap-learn>=0.5.5
+hdbscan>=0.8.33
+
+# -- Utilidades de desarrollo -------------------------------------------------
+jupyter>=1.0.0
+ipykernel>=6.27.0
+ipywidgets>=8.1.0
+python-dotenv>=1.0.0
+black>=23.0.0
