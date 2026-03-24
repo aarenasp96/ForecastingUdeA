@@ -1,0 +1,12 @@
+{
+  "max_depth": 5,
+  "learning_rate": 0.07938557806210307,
+  "n_estimators": 700,
+  "subsample": 0.7257485139546215,
+  "colsample_bytree": 0.8703371855922928,
+  "min_child_weight": 18,
+  "reg_alpha": 0.05756459015408262,
+  "reg_lambda": 0.004290725299934787,
+  "tree_method": "hist",
+  "random_state": 42
+}
