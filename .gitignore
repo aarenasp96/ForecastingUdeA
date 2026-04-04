@@ -229,3 +229,5 @@ config/local.yaml
 *.h5
 
 .claude/
+
+lightning_logs/
