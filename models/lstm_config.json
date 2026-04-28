@@ -1,0 +1,34 @@
+{
+  "seq_features": [
+    "demand_kwh",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "month_sin",
+    "month_cos",
+    "is_holiday",
+    "is_weekend",
+    "demand_lag_24h",
+    "demand_lag_168h",
+    "demand_rmean_24h",
+    "demand_rstd_24h",
+    "oni",
+    "is_covid_lockdown"
+  ],
+  "target": "demand_kwh",
+  "seq_len": 168,
+  "horizon": 1,
+  "lstm_arch": {
+    "input_size": 15,
+    "hidden_size": 128,
+    "num_layers": 2,
+    "dropout": 0.2,
+    "residual": true
+  },
+  "best_epochs": {
+    "ANTIOQUIA": 23,
+    "CUNDINAMARCA": 14,
+    "CARIBE": 8
+  }
+}
